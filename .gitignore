@@ -1,0 +1,32 @@
+# Yerel Python ortamı ve önbellekler
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.test-work/
+
+# Kaynak veri ve üretilmiş deney dosyaları; klasör açıklamaları korunur
+data/**/*
+!data/**/
+!data/**/README.md
+!data/**/.gitkeep
+outputs/**/*
+!outputs/**/
+!outputs/**/README.md
+!outputs/**/.gitkeep
+
+# Yerel ayarlar
+.env
+.env.*
+.vscode/
+/.submission-review-*/
+/busbra-run-*/
+/reports/
+/teslim/
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
